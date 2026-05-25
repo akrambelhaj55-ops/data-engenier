@@ -1,0 +1,51 @@
+id_offre,titre,entreprise,ville,salaire,type_contrat,description,date_publication,source,salaire_clean
+OFFRE-1000,Expert Big Data,DataSolutions MA,Marrakech,A négocier,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casa.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1001,Développeur BI,Maroc Telecom,Casablanca,14166,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,14166.0
+OFFRE-1002,Data Scientist,TechMorocco,Tanger,13 000 DH,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1003,Data Analyst,IndusTanger,Casablanca,29729,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,29729.0
+OFFRE-1004,Expert Big Data,Alkimiy,Tanger,Entre 12k et 19k,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1005,Data Engineer,Attijariwafa,Casablanca,Entre 9k et 15k,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1006,Data Analyst,TechMorocco,Casablanca,15 000 DH,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1007,Data Scientist,DataSolutions MA,Marrakech,Entre 8k et 20k,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1008,Data Engineer,IndusTanger,Tanger,12 000 DH,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1009,Développeur BI,Alkimiy,Rabat,20 000 DH,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1010,Data Analyst,Alkimiy,Rabat,Entre 8k et 15k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1011,Expert Big Data,TechMorocco,Rabat,A négocier,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1012,Expert Big Data,DataSolutions MA,Rabat,14 000 DH,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1013,Expert Big Data,Attijariwafa,Marrakech,A négocier,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1014,Expert Big Data,Alkimiy,Tanger,Entre 11k et 19k,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1015,Data Analyst,TechMorocco,Rabat,16814,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à Rabat.,2026-04-17,Simulation_Web_Scraping,16814.0
+OFFRE-1016,Développeur BI,Maroc Telecom,Tanger,Entre 11k et 18k,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1017,Expert Big Data,Attijariwafa,Marrakech,Entre 10k et 17k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casa.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1018,Data Scientist,TechMorocco,Casablanca,A négocier,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casa.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1019,Data Analyst,Alkimiy,Tanger,A négocier,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casa.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1020,Expert Big Data,Maroc Telecom,Tanger,A négocier,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1021,Data Scientist,TechMorocco,Tanger,11 000 DH,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1022,Data Scientist,DataSolutions MA,Tanger,A négocier,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1023,Data Scientist,Alkimiy,Tanger,Entre 10k et 20k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1024,Data Engineer,Maroc Telecom,Casablanca,19 000 DH,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Rabat.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1025,Data Scientist,Alkimiy,Casablanca,19161,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,19161.0
+OFFRE-1026,Data Engineer,TechMorocco,Tanger,Entre 8k et 20k,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Rabat.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1027,Data Scientist,Attijariwafa,Rabat,A négocier,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1028,Développeur BI,DataSolutions MA,Marrakech,22 000 DH,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1029,Data Analyst,Attijariwafa,Tanger,17 000 DH,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1030,Data Engineer,Attijariwafa,Rabat,20 000 DH,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casa.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1031,Développeur BI,Maroc Telecom,Rabat,16502,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casa.,2026-04-17,Simulation_Web_Scraping,16502.0
+OFFRE-1032,Data Scientist,Attijariwafa,Tanger,21 000 DH,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1033,Data Engineer,TechMorocco,Marrakech,Entre 10k et 15k,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1034,Développeur BI,TechMorocco,Casablanca,Entre 10k et 16k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1035,Data Analyst,Alkimiy,Tanger,24 000 DH,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1036,Expert Big Data,IndusTanger,Tanger,Entre 12k et 19k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1037,Développeur BI,Maroc Telecom,Casablanca,A négocier,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à Marrakech.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1038,Data Analyst,IndusTanger,Marrakech,16170,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,16170.0
+OFFRE-1039,Data Engineer,IndusTanger,Rabat,18 000 DH,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1040,Data Scientist,Alkimiy,Casablanca,29062,Freelance,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,29062.0
+OFFRE-1041,Développeur BI,IndusTanger,Tanger,Entre 12k et 18k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Marrakech.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1042,Data Engineer,Attijariwafa,Tanger,A négocier,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à tanger.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1043,Développeur BI,IndusTanger,Casablanca,27693,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Rabat.,2026-04-17,Simulation_Web_Scraping,27693.0
+OFFRE-1044,Data Analyst,Alkimiy,Casablanca,A négocier,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1045,Expert Big Data,Attijariwafa,Rabat,A négocier,CDI,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1046,Data Scientist,Maroc Telecom,Tanger,A négocier,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à Casablanca.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1047,Expert Big Data,TechMorocco,Tanger,17 000 DH,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Marrakech.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1048,Data Analyst,Alkimiy,Casablanca,A négocier,CDD,Nous recherchons un profil expert en Python et SQL pour notre bureau à TANGIER.,2026-04-17,Simulation_Web_Scraping,
+OFFRE-1049,Data Analyst,Attijariwafa,Casablanca,Entre 8k et 15k,Indifférent,Nous recherchons un profil expert en Python et SQL pour notre bureau à Tanger.,2026-04-17,Simulation_Web_Scraping,
